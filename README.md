@@ -13,6 +13,7 @@ Generate and edit images with Google's Nano Banana 2.1 through one REST API. Thi
 
 ## Related Projects
 
+- [Nano Banana 2.1 API on Hugging Face](https://huggingface.co/Muapi/Nano-Banana-2.1-API)
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [Nano Banana 2.1 on MuAPI](https://muapi.ai/nano-banana-2.1) — Landing page, endpoint comparison, and FAQ for this repository's API.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Open-source generative-media app and model references.
