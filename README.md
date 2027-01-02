@@ -11,6 +11,17 @@ Generate and edit images with Google's Nano Banana 2.1 through one REST API. Thi
 - **API introduction:** https://muapi.ai/docs/introduction
 - **Pricing:** https://muapi.ai/pricing
 
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| Nano Banana 2.1 | JavaScript / TypeScript | [`npm install nano-banana-2.1-api`](https://www.npmjs.com/package/nano-banana-2.1-api) |
+| Nano Banana 2.1 | n8n | community node [`n8n-nodes-nano-banana-2.1-api`](https://www.npmjs.com/package/n8n-nodes-nano-banana-2.1-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## Related Projects
 
 - [Nano Banana 2.1 API on Hugging Face](https://huggingface.co/Muapi/Nano-Banana-2.1-API)
